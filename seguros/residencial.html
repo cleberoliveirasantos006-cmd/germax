@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguro Residencial | GERMAX</title>
+  <link rel="icon" type="image/png" href="../assets/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <a href="../index.html" class="logo-link" aria-label="Página inicial GERMAX">
+        <img src="../assets/brand/logo-light.png" data-logo-light="../assets/brand/logo-light.png" data-logo-dark="../assets/brand/logo-dark.png" alt="GERMAX Corretora de Seguros" class="logo-img">
+      </a>
+      <nav class="nav-desktop" aria-label="Menu principal">
+        <a href="../seguros.html">Seguros</a>
+        <a href="../sobre.html">Sobre</a>
+        <a href="../contato.html">Contato</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Alternar modo claro e escuro">
+          <svg id="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+          <svg id="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="display: none;"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 0 0-1.41 0 .996.996 0 0 0 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0a.996.996 0 0 0 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 0 0 0-1.41.996.996 0 0 0-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+        </button>
+        <a href="../cotacao.html" class="btn btn-primary">Fazer cotação</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="mobile-menu" aria-label="Menu móvel">
+      <a href="../seguros.html">Seguros</a>
+      <a href="../sobre.html">Sobre</a>
+      <a href="../contato.html">Contato</a>
+      <a href="../cotacao.html" class="btn btn-primary">Fazer cotação</a>
+    </nav>
+  </header>
+
+  <main style="padding-top: 12px;">
+    <section class="hero" style="min-height: 4vh;">
+      <div class="container">
+        <h1>Seguro Residencial</h1>
+        <p>Proteção para sua casa, seu patrimônio e sua rotina.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div style="width: 100%; height: 400px; background: var(--color-ivory); border-radius: var(--border-radius); overflow: hidden; margin-bottom: var(--spacing-lg); border: 2px dashed #ccc;">
+       <img src="../assets/brand/residencial.jpeg" alt="Automóvel" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;">
+      </div>
+
+      <div class="grid-diferenciais" style="grid-template-columns: 1fr 2fr;">
+        <div>
+          <h2>Para quem é?</h2>
+          <p>Proprietários e inquilinos que desejam proteger sua moradia, móveis e equipamentos contra imprevistos.</p>
+        </div>
+        <div>
+          <h2>Possibilidades de cobertura (a validar)</h2>
+          <ul style="margin-left: 20px; margin-bottom: 20px;">
+            <li>Incêndio, raio e explosão;</li>
+            <li>Roubo de bens e furto qualificado;</li>
+            <li>Danos elétricos e curtos-circuitos;</li>
+            <li>Assistência 24h (encanador, eletricista, chaveiro).</li>
+          </ul>
+          <p style="font-size: 0.9rem; color: var(--color-gray-text);"><em>*Coberturas dependem do produto contratado e condições da apólice.</em></p>
+        </div>
+      </div>
+      
+      <div style="margin-top: var(--spacing-xl); background: var(--color-ivory); padding: var(--spacing-md); border-radius: var(--border-radius);">
+        <h2 class="text-center" style="margin-bottom: var(--spacing-md);">Dúvidas Frequentes</h2>
+        <div style="max-width: 800px; margin: 0 auto;">
+          <details style="margin-bottom: 10px; cursor: pointer; background: #fff; padding: 15px; border-radius: 8px;">
+            <summary style="font-weight: 600; color: var(--color-black);">Quem aluga precisa de seguro residencial?</summary>
+            <p style="margin-top: 10px; color: var(--color-gray-text);">Sim! O seguro pode proteger os bens do inquilino dentro do imóvel, além de cobrir eventuais danos causados ao imóvel do locador.</p>
+          </details>
+          <details style="cursor: pointer; background: #fff; padding: 15px; border-radius: 8px;">
+            <summary style="font-weight: 600; color: var(--color-black);">A casa precisa estar quitada?</summary>
+            <p style="margin-top: 10px; color: var(--color-gray-text);">Não. O seguro residencial protege o imóvel independentemente de estar financiado ou quitado.</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--spacing-lg);">
+        <a href="../cotacao.html?produto=residencial" class="btn-block">
+          <h3>Seguro de Residencia</h3>
+          <p>Cuidado para você e quem faz parte da sua história.</p>
+          <span class="link-arrow">Quero uma cotação →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer bg-ivory">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GERMAX Administradora de Seguros. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+  <a href="https://wa.me/5566984261760?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20seguro%20residencial." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
