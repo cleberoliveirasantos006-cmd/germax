@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================
-  // 4. MODO ESCURO E TROCA DE LOGOS
+  // 4. MODO ESCURO
   // =========================================
   const themeToggle = document.getElementById('theme-toggle');
   const iconSun = document.getElementById('icon-sun');
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // =========================================
-  // 5. VFX — REVEAL, HEADER INTELIGENTE E 3D TILT
+  // 5. VFX — 
   // =========================================
   const revealElements = document.querySelectorAll('.reveal');
   const revealObserver = new IntersectionObserver((entries, observer) => {
