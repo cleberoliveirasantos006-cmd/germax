@@ -270,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
           sessionStorage.setItem('germax_produto_pre_selecionado', decodeURIComponent(produto));
         }
       } catch (err) {
-        // Silencioso — não quebra a navegação se algo falhar
+        // pass
       }
     });
   });
